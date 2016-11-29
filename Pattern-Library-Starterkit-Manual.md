@@ -36,6 +36,3 @@ As you implement your project you can add and maintain your patterns to your pat
 8. Set your pattern page "visible"
 
 If you like, you can also create & maintain patterns by manually adding folders and pattern.txt files to your /content folder. Consult [Kirby CMS doc](http://getkirby.com/docs) for further details.
-
-#### Keep on adding patterns...
-If you have questions, contact me on [Twitter](https://twitter.com/jjchieferson) or [Github](https://github.com/chieferson/pattern-library-starterkit)
