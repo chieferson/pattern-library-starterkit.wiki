@@ -10,7 +10,7 @@ In order to work with this "Pattern Library Starterkit", you have to set up your
 ### Creating your first pattern
 There are two procedures how I recoomend to add Patterns
 
-#### 1. Early Design Phase (no implementation done, yet)
+#### A. Early Design Phase (no implementation done, yet)
 I recommend to start as early as possible setting up and maintaining your patterns for your project. The most important two topics you should take care of are the **structure** of your pattern library and the **naming** of your patterns.
 
 1. Add an "Overview Page(s)" to create a structure page like "form elements"
@@ -21,7 +21,7 @@ I recommend to start as early as possible setting up and maintaining your patter
 6. DONE... you can preview the pattern right away
 7. Set your pattern page "visible"
 
-#### 2. Production Phase (frontend implementation done)
+#### B. Production Phase (frontend implementation done)
 As you implement your project you can add and maintain your patterns to your pattern library.
 
 *If you already created the pattern in early design phase, you can build on top of your work and skip to to step 5.*
