@@ -3,7 +3,7 @@
 ### Set Up your Pattern Library
 In order to work with this "Pattern Library Starterkit", you have to set up your frontend resources links to demo live working code.
 
-1. Go to **Kirby Settings** section ((link: panel text: Admin Panel) > Main Menu > Settings)
+1. Go to **Kirby Settings** section (Admin Panel > Main Menu > Settings)
 2. Set your CSS and JS reference links for **Pattern Demo** (The links will be added in pattern demo iFrame HEAD section and at the end of BODY)
 3. Activate the **"Comments Feature"** if you like. This will enable a user comment discussion to every pattern page.
 4. Change the content of **Home** as you like...
