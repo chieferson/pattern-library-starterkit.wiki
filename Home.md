@@ -1,3 +1,5 @@
+# Pattern Library Starterkit Manual
+
 ### Set Up your Pattern Library
 In order to work with this "Pattern Library Starterkit", you have to set up your frontend resources links to demo live working code.
 
